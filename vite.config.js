@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base : "/my-project/",
+  base: '/pankajrautela132.github.io/',
   plugins: [
     react({
       babel: {
