@@ -1,0 +1,78 @@
+.container1 {
+    height: auto;
+    width: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.left-sec {
+    width: 60%;
+    /* height: 100vh; */
+    /* border: 2px solid rgb(114, 14, 14); */
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-sec {
+    width: 40%;
+    height: 100vh;
+    /* border: 2px solid rgb(65, 211, 20); */
+    padding: 20px;
+}
+
+.box {
+    width: 50%;
+    max-width: 600px;
+    /* height: 50vh; */
+    /* border: 1px solid rgb(100, 30, 30); */
+    overflow: hidden;
+    padding: 10px;
+}
+
+.box img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.product-name {
+    padding: 20px;
+    /* background-color: rgb(49, 41, 41); */
+    color: grey;
+}
+
+.price-se {
+    padding: 20PX;color: grey;
+}
+
+.cart-btn {
+    width: 100%;
+    /* background-color: rgb(94, 16, 131); */
+    padding: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.cart-btn button {
+    width: 48%;
+    padding: 10px;
+}
+.pincode{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-content: flex-start; */
+    gap: 5px;
+}
+.pincode input{
+    padding: 10px;
+    border: 1px solid grey;
+    border-radius: 10px;
+}

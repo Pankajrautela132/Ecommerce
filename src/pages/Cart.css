@@ -1,0 +1,96 @@
+.cart-sec {
+    height: 100vh;
+    width: 100%;
+    /* background-color: yellow; */
+}
+
+.track-q {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: pink; */
+    padding: 20px;
+    border: 1px solid grey;
+
+}
+
+.track-q h2 {
+    font-weight: 500;
+    color: grey;
+    font-size: clamp(1rem, 1vw, 2rem);
+}
+
+.cart-data {
+    height: auto;
+    width: 30%;
+    /* background-color: blue; */
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.empty-cart {
+    width: 100%;
+    /* height: 100%; */
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.empty-cart img {
+    width: 30%;
+
+
+}
+
+.cart-data h2 {
+    font-size: clamp(1rem 2vw 1.7rem);
+    color: black;
+    font-size: 300;
+
+}
+
+.cart-data h3 {
+    font-size: clamp(1rem 2vw 1.4rem);
+    color: grey;
+    font-size: 200;
+
+}
+
+.popular-item {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    /* background-color: yellow; */
+    gap: 20px;
+    padding: 20px;
+}
+
+.popular-item button {
+    padding: 5px;
+    background-color: transparent;
+    cursor: pointer;
+    border: 1px solid grey;
+
+}
+
+.login {
+    width: 100%;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+button:hover{
+    border: none;
+}
+
+.login button {
+    width: 10rem;
+    padding: 15px;
+    color: green;
+    /* font-size: 0.9rem; */
+    border: 1px solid green;    cursor: pointer;
+}   

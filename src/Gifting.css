@@ -1,0 +1,83 @@
+.Gift_section{
+    height: auto;
+    width: 100%;
+    text-align: center;    background-color: #f7f7f7;
+}
+.Gift_section h2{
+    font-weight: 500;    background-color: #f9f8fa;
+    /* padding: 10px 0px; */
+  margin-bottom: 20px;    
+}
+.Gift_section h1{
+        background-color: #f9f8fa;    padding: 10px 0px;
+margin-top: 20px;
+      }
+.product-slider {
+  position: relative;
+  width: 100%;
+  /* margin: auto; */
+  /* padding: 20px; */
+}
+
+.slider-window {
+  overflow: hidden;
+  width: 100%;
+}
+
+.slider-track {
+  display: flex;
+  gap: 15px;
+  transition: transform 0.5s ease;
+}
+
+.product-card {
+  min-width: 290px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 13px;
+  text-align: center;
+  transition: 1s ease;
+}
+.product-card:hover{
+  transform: translateY(-10px);
+}
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  font-size: 22px;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.nav-btn.left {
+  left: 10px;
+  color: white;
+  /* background-color: grey; */
+  transition: 1s ease;
+}
+
+.nav-btn.right {
+  right: 20px;
+  color: white;
+  /* background-color: grey; */
+}
+.nav-btn.left:hover{
+ background-color: rgb(247, 247, 247);
+ color: black;
+}
+.nav-btn.right:hover{
+ background-color: rgb(247, 247, 247);
+ color: black;
+}
