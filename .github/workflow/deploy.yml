@@ -1,0 +1,38 @@
+name : Deploy React + Vite to Github Pages 
+
+on:
+  push:
+    branches:
+      - main:
+
+jobs:
+    build-deploy:
+      runs-on: ubuntu-latest
+
+      steps:
+          #checkout the repo
+          - name: Checkout code
+            uses: action/checkout@v3 
+
+           #setup node 
+          - name: Setup Node.js
+            uses: action/step-node@v3
+            with:
+              node-version:18
+             
+           #Install dependency 
+          - name: Install Dependencies 
+            run : npm install
+              
+           #Build the project 
+          - name: Build project
+            run : npm build 
+           
+           #deploy pages 
+          - name: Deploy to Github pages
+            uses: peaceiris/actions-gh-pages@v3
+            with:
+                  github_token: ${{ secrets.GITHUB_TOKEN }}
+                  publish_dir: dist
+
+              
